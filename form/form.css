@@ -1,0 +1,24 @@
+.box {
+  background: #f2f2f2;
+  width: 300px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+input {
+  width: 90%;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 20px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#msg {
+  font-size: 14px;
+}
